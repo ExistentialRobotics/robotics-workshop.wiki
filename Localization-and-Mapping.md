@@ -1,5 +1,3 @@
-Welcome to the Wiki page for Localization and Mapping Workshop!
-
 Before getting started, make sure that you have installed the requirements listed on the main page.
 
 In order to run the scripts, please follow the respective instructions.
