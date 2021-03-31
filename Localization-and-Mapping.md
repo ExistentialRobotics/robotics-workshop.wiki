@@ -4,7 +4,7 @@ In order to run the scripts, please follow the respective instructions.
 
 ## Change to the Correct Directory (Demo 0)
 ```shell
-cd robotics-workshop # Change directory to the cloned repository
+cd robotics-workshop   # Change directory to the cloned repository
 pipenv shell   # Activate robotics-workshop virtual environment
 ```
 
