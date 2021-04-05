@@ -6,28 +6,29 @@ In order to run the scripts, please follow the respective instructions.
 ```shell
 cd robotics-workshop   # Change directory to the cloned repository
 pipenv shell   # Activate robotics-workshop virtual environment
+cd localization_and_mapping/scripts/ # Change directory to the location of the scripts
 ```
 
 ## LiDAR Point Cloud (Demo 1)
 Running the following script pops up a graphical window showing a demo for LiDAR point cloud mapping:
 ```shell
-python localization_and_mapping/scripts/lidar_point_cloud.py
+python lidar_point_cloud.py
 ```
 
 ## Occupancy Grid Mapping (Demo 2)
 Running the following script pops up a graphical window showing a demo for occupancy grid mapping via the log-odds method:
 ```shell
-python localization_and_mapping/scripts/log_odds_mapping.py
+python log_odds_mapping.py
 ```
 
 ## Dead-reckoning (Demo 3)
 Running the following script pops up a graphical window showing a demo for robot localization using only motion sensors. This method is called *Dead-reckoning*:
 ```shell
-python localization_and_mapping/scripts/dead_reckoning.py
+python dead_reckoning.py
 ```
 
 ## Particle Filter Localization (Demo 4)
 Running the following script pops up a graphical window showing a demo for robot localization using both motion sensors and LiDAR measurements through Particle Filtering:
 ```shell
-python localization_and_mapping/scripts/pf_localization.py
+python pf_localization.py
 ```

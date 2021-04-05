@@ -6,22 +6,23 @@ In order to run the scripts, please follow the respective instructions.
 ```shell
 cd robotics-workshop   # Change directory to the cloned repository
 pipenv shell   # Activate robotics-workshop virtual environment
+cd motion_planning/scripts/ # Change directory to the location of the scripts
 ```
 
 ## Dijkstra Search (Demo 1)
 Running the following script pops up a graphical window showing a demo for the Dijkstra search algorithm:
 ```shell
-python motion_planning/scripts/dijkstra.py
+python dijkstra.py
 ```
 
 ## A-Star Search (Demo 2)
 Running the following script pops up a graphical window showing a demo for the A-Star search algorithm:
 ```shell
-python motion_planning/scripts/a_star.py
+python a_star.py
 ```
 
 ## Path-Planning (Demo 3)
 Running the following script pops up a graphical window showing a demo for path-planning, where a temporary goal is calculated and A-Star is used to determine a path to it:
 ```shell
-python motion_planning/scripts/path_planning.py
+python path_planning.py
 ```
