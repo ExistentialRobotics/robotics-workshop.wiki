@@ -54,7 +54,7 @@ pipenv shell
 
 ## PyCharm (Optional)
 
-PyCharm is an *Integrated Development Environment* (IDE) used for programming in Python. You can execute the demo scripts via PyCharm terminal instead of activating *robotics-workshop* virtual environment.
+PyCharm is an *Integrated Development Environment* (IDE) used for programming in Python. You can execute the demo scripts via PyCharm terminal instead of activating `robotics-workshop` virtual environment.
 
 1. Go to the PyCharm [download page](https://www.jetbrains.com/pycharm/download/).
 2. Select the proper operating system and choose the **Community** version.
@@ -62,4 +62,4 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
 4. In order to start PyCharm, follow the below steps:
   * Open a terminal.
   * Change directory to `pycharm-community-2020.X.X/bin`.
-  * Run `./pycharm.sh` in your termial.
+  * Run `./pycharm.sh` in your terminal.
