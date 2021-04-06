@@ -111,6 +111,6 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
   * Change directory to `pycharm-community-2020.X.X/bin`:
     ```shell
        cd ~
-       cd  Downloads
+       cd Downloads
     ```
   * Run `./pycharm.sh` in your terminal.
