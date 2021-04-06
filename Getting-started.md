@@ -1,25 +1,32 @@
+
 Welcome to the Robotics-Workshop wiki!
 
 The following steps show how to install each component. Please contact the instructor team in the case that you encountered any problem.
 
 ## Check Python version
 
-You need to have Python and pip tool installed. Open a terminal and type:
+You need to have Python and pip tool installed. Open a terminal ([PowerShell](https://docs.microsoft.com/en-us/powershell/scripting/windows-powershell/install/installing-windows-powershell) for Windows users) and type:
 
 ```shell
 python -V
 ```
+or
+```shell
+python3 -V
+```
 
-If you see this Python version or higher, continue.
+If you see this Python version or higher, skip the next part. (For Windows users, don't skip)
 
 > Python 3.7.0
 
 Pip tool should already be installed in this Python version or higher.
 
 
-## Python 3.7
+## Install Python 3.7
 
-If you have already installed Python 3.7, you may skip this part.
+If you have already installed Python 3.7 or higher, you may skip this part.  (For Windows users, double check regardless)
+
+### Ubuntu / Mac
 
 1. Open a terminal and start by updating the packages list and installing the prerequisites:
 
@@ -47,6 +54,13 @@ sudo apt install python3.7
 ```shell
 python3.7 --version
 ```
+### Windows
+
+ 1. If you have Python installed before but don't remember having added Python to PATH or not, uninstall Python.
+ 2. Download the installer file of the latest Python 3 stable release at [Python.org](https://www.python.org/downloads/windows/)
+ 3. Install, remember to select the checkbox :white_square_button:  *Add Python 3.9 to PATH*
+ 4. Customize installation to an easy to find location, like `C:\Python39`
+ 5. Disable `Python.exe` and `Python3.exe` App Installers in *Settings > Manage App Execution Aliases*
 
 ## Pipenv
 
@@ -58,12 +72,29 @@ In order to install pipenv, type the following in your terminal:
 pip install pipenv --user
 ```
 
+**For Windows users**: ignore the warning/suggestion to upgrade pip.
+
 ## Installing Python Packages
 
+### Ubuntu / Mac
 ```shell
 git clone https://github.com/ExistentialRobotics/robotics-workshop.git
 cd robotics-workshop
 pipenv install --skip-lock
+pipenv shell
+```
+### Windows
+
+ 1. Download and extract ZIP file of the workshop's [repo](https://github.com/ExistentialRobotics/robotics-workshop) to an easy to find location
+ 2. Go into folder where `Pipfile` is located
+ 3. Open `Pipfile` with any text editor and modify the line ***python_version = "3.7"*** to your version (e.g. 3.9)
+ 4. Shift + Right Click (while not selecting any file) and choose "*Open PowerShell window here*"
+ 5.  To install the virtual environment (with dependencies stated in `Pipfile`)
+ ```shell
+pipenv install --skip-lock
+```
+ 6. To activate this project's virtualenv
+ ```shell
 pipenv shell
 ```
 
