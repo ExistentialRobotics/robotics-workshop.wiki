@@ -14,6 +14,8 @@ Running the following script pops up a graphical window showing a demo for the D
 ```shell
 python dijkstra.py
 ```
+The following graphic should appear to display the Dijkstra search algorithm running:
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/motion_planning/results_pictures/dijkstra.png)
 
 ## A-Star Search (Demo 2)
 Running the following script pops up a graphical window showing a demo for the A-Star search algorithm:
@@ -28,3 +30,5 @@ Running the following script pops up a graphical window showing a demo for path-
 ```shell
 python path_planning.py
 ```
+The following graphic should appear to display the path-planning algorithm running:
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/motion_planning/results_pictures/path_planning.png)
