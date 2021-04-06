@@ -2,7 +2,7 @@ Welcome to the Robotics-Workshop wiki!
 
 The following steps show how to install each component. Please contact the instructor team in the case that you encountered any problem.
 
-## Python 3.7
+## Check Python version
 
 You need to have Python and pip tool installed. Open a terminal and type:
 
@@ -15,6 +15,9 @@ If you see this Python version or higher, continue.
 > Python 3.7.0
 
 Pip tool should already be installed in this Python version or higher.
+
+
+## Python 3.7
 
 If you have already installed Python 3.7, you may skip this part.
 
