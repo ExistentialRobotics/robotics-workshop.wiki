@@ -113,4 +113,5 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
        cd ~
        cd Downloads/pycharm-community-2020.3.5/bin/
     ```
-  * Run `./pycharm.sh` in your terminal.
+  * Run `./pycharm.sh` in your terminal and a license agreement window should open up.
+  * Click `Continue` and PyCharm should finish downloading. The PyCharm welcome window should then open. 
