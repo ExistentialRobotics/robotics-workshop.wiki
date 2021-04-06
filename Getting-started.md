@@ -108,5 +108,8 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
 3. Download the *.zip* file and unpack it. You will find a folder named `pycharm-community-2020.X.X`.
 4. In order to start PyCharm, follow the below steps:
   * Open a terminal.
-  * Change directory to `pycharm-community-2020.X.X/bin`.
+  * Change directory to `pycharm-community-2020.X.X/bin`:
+    ```shell
+       python -V
+    ```
   * Run `./pycharm.sh` in your terminal.
