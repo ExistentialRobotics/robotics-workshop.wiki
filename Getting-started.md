@@ -85,19 +85,20 @@ pipenv shell
 ```
 ### Windows
 
- 1. Download and extract ZIP file of the workshop's [repo](https://github.com/ExistentialRobotics/robotics-workshop) to an easy to find location
- 2. Go into folder where `Pipfile` is located
- 3. Open `Pipfile` with any text editor and modify the line ***python_version = "3.7"*** to your version (e.g. 3.9)
- 4. Shift + Right Click (while not selecting any file) and choose "*Open PowerShell window here*"
- 5.  To install the virtual environment (with dependencies stated in `Pipfile`)
+ 1. Download and extract ZIP file of the workshop's [repo](https://github.com/ExistentialRobotics/robotics-workshop) to an easy to find location.
+ 2. Go into folder where `Pipfile` is located.
+ 3. Open `Pipfile` with any text editor and modify the line ***python_version = "3.7"*** to your version (e.g. 3.9).
+ 4. Shift + Right Click (while not selecting any file) and choose "*Open PowerShell window here*".
+ 5.  To install the virtual environment (with dependencies stated in `Pipfile`):
  ```shell
 pipenv install --skip-lock
 ```
- 6. To activate this project's virtualenv
+ 6. To activate this project's virtualenv:
  ```shell
 pipenv shell
 ```
-
+ 7. cd to the specific project folder as needed.
+ 
 ## PyCharm (Optional)
 
 PyCharm is an *Integrated Development Environment* (IDE) used for programming in Python. You can execute the demo scripts via PyCharm terminal instead of activating `robotics-workshop` virtual environment.
