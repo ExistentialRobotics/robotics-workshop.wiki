@@ -105,7 +105,9 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
 
 1. Go to the PyCharm [download page](https://www.jetbrains.com/pycharm/download/).
 2. Select the proper operating system and choose the **Community** version.
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/pycharm_download.png)
 3. Download the *.zip* file. It should be in the Downloads folder. Open the file explorer, navigate to the Downloads folder, and extract the *.zip* file into the Downloads folder. You will find a folder named `pycharm-community-2020.X.X`.
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/extract_pycharm.png)
 4. In order to start PyCharm, follow the below steps:
   * Open a terminal.
   * Change directory to `pycharm-community-2020.X.X/bin`:
@@ -113,5 +115,8 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
        cd ~
        cd Downloads/pycharm-community-2020.3.5/bin/
     ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/cd_pycharmdir.png)
   * Run `./pycharm.sh` in your terminal and the JetBrains Privacy Policy  window should open.
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/privacy_policy.png)
   * Click `Continue` and PyCharm should finish downloading. The PyCharm welcome window should then open. 
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/welcome_window.png)
