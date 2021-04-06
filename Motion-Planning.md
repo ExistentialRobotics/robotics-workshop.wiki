@@ -21,7 +21,7 @@ Running the following script pops up a graphical window showing a demo for the A
 python a_star.py
 ```
 The following graphic should appear to display the A-Star search algorithm running:
-![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/motion_planning/results_pictures/a_star.png)
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/motion_planning/results_pictures/a_star.png =250x)
 
 ## Path-Planning (Demo 3)
 Running the following script pops up a graphical window showing a demo for path-planning, where a temporary goal is calculated and A-Star is used to determine a path to it:
