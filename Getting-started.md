@@ -105,11 +105,12 @@ PyCharm is an *Integrated Development Environment* (IDE) used for programming in
 
 1. Go to the PyCharm [download page](https://www.jetbrains.com/pycharm/download/).
 2. Select the proper operating system and choose the **Community** version.
-3. Download the *.zip* file and unpack it. You will find a folder named `pycharm-community-2020.X.X`.
+3. Download the *.zip* file. It should be in the Downloads folder. Open the file explorer, navigate to the Downloads folder, and extract the *.zip* file into the Downloads folder. You will find a folder named `pycharm-community-2020.X.X`.
 4. In order to start PyCharm, follow the below steps:
   * Open a terminal.
   * Change directory to `pycharm-community-2020.X.X/bin`:
     ```shell
-       python -V
+       cd ~
+       cd  Downloads
     ```
   * Run `./pycharm.sh` in your terminal.
