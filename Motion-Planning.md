@@ -20,8 +20,9 @@ The following graphic should appear to display the Dijkstra search algorithm run
 ## A-Star Search (Demo 2)
 Running the following script pops up a graphical window showing a demo for the A-Star search algorithm:
 ```shell
-python a_star.py
+python a_star.py --eps 1
 ```
+Try different values for `eps` to see how it affects the search.
 The following graphic should appear to display the A-Star search algorithm running:
 ![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/motion_planning/results_pictures/a_star.png)
 
