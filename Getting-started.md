@@ -34,26 +34,34 @@ If you have already installed Python 3.7 or higher, you may skip this part.  (Fo
 sudo apt update
 sudo apt install software-properties-common
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/update_install.png)
 
 2. Next, add the deadsnakes PPA to your sources list:
 
 ```shell
 sudo add-apt-repository ppa:deadsnakes/ppa
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/deadsnakes_1.png)
+
 
 When prompted press `Enter` to continue.
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/deadsnakes_2.png)
 
 3. Once the repository is enabled, install Python 3.7 with:
 
 ```shell
 sudo apt install python3.7
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/python_install_1.png)
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/python_install_2.png)
 
 4. At this point, Python 3.7 is installed on your Ubuntu system and ready to be used. You can verify it by typing:
 
 ```shell
 python3.7 --version
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/python_vcheck.png)
+
 ### Windows
 
  1. If you have Python installed before but don't remember having added Python to PATH or not, uninstall Python.
@@ -71,6 +79,7 @@ In order to install pipenv, type the following in your terminal:
 ```shell
 pip install pipenv --user
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/pipenv_install.png)
 
 **For Windows users**: ignore the warning/suggestion to upgrade pip.
 
@@ -83,6 +92,8 @@ cd robotics-workshop
 pipenv install --skip-lock
 pipenv shell
 ```
+![](https://github.com/ExistentialRobotics/robotics-workshop/blob/main/tutorial_pictures/clone.png)
+
 ### Windows
 
  1. Download and extract ZIP file of the workshop's [repo](https://github.com/ExistentialRobotics/robotics-workshop) to an easy to find location.
